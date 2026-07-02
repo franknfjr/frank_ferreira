@@ -22,6 +22,7 @@ import { Socket } from "phoenix";
 import { LiveSocket } from "phoenix_live_view";
 import topbar from "../vendor/topbar";
 import { initialize as initCopyButton } from "./copy-button";
+import { initialize as initViewSource } from "./view-source";
 import { onDocumentReady } from "./helpers";
 import { fixBlockquotes } from "./content";
 import ParseHTML from "./parse-html";
@@ -118,6 +119,7 @@ Hooks.Utterances = {
 
 onDocumentReady(() => {
   initCopyButton();
+  initViewSource();
   fixBlockquotes();
 });
 
