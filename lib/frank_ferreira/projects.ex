@@ -15,7 +15,7 @@ defmodule FrankFerreira.Projects do
         id: "oculpado",
         name: "O Culpado",
         date: ~D[2026-07-05],
-        image: nil,
+        image: "/images/oculpado.png",
         description:
           gettext(
             "Real-time app where fans vote on who to blame for a team's elimination, updating live for everyone on the page."
