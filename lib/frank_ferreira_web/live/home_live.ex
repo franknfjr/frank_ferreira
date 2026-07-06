@@ -6,10 +6,17 @@ defmodule FrankFerreiraWeb.HomeLive do
     locale = Map.get(session, "locale", socket.assigns[:locale] || "en")
     posts = Blog.published_posts(locale) |> Enum.take(3)
     shipped = FrankFerreira.Projects.recent(3)
+    shipping = FrankFerreira.Projects.shipping()
     if connected?(socket), do: Process.send_after(self(), :tick, 60_000)
 
     {:ok,
-     assign(socket, posts: posts, shipped: shipped, locale: locale, now: format_local_time())}
+     assign(socket,
+       posts: posts,
+       shipped: shipped,
+       shipping: shipping,
+       locale: locale,
+       now: format_local_time()
+     )}
   end
 
   def handle_info(:tick, socket) do
@@ -67,11 +74,11 @@ defmodule FrankFerreiraWeb.HomeLive do
                 <li>
                   → <%= gettext("shipping") %>
                   <a
-                    href="https://agendaletiva.com.br"
+                    href={@shipping.url}
                     target="_blank"
                     style="color:var(--accent);text-decoration:none;"
                   >
-                    agendaletiva.com.br
+                    <%= @shipping.name %>
                   </a>
                   🔥
                 </li>

@@ -12,6 +12,27 @@ defmodule FrankFerreira.Projects do
   def list do
     [
       %{
+        id: "oculpado",
+        name: "O Culpado",
+        date: ~D[2026-07-05],
+        image: nil,
+        description:
+          gettext(
+            "Real-time app where fans vote on who to blame for a team's elimination, updating live for everyone on the page."
+          ),
+        full_description:
+          gettext(
+            "O Culpado takes matches where a team was knocked out or lost and shows only the players who actually took the field for the losing side. You point at as many as you want as the ones to blame, and the vote updates in real time for everyone watching. Fan opinion turned into a live ranking, built with Elixir, Phoenix, and LiveView with PubSub, SQLite for persistence, and deployed on Fly.io. Open-source."
+          ),
+        url: "https://oculpado.fly.dev",
+        github: "https://github.com/franknfjr/oculpado",
+        tech: [
+          %{name: "Elixir", logo: "elixir-lang.org"},
+          %{name: "Phoenix", logo: "phoenixframework.org"},
+          %{name: "LiveView", logo: "phoenixframework.org"}
+        ]
+      },
+      %{
         id: "serpent",
         name: "Serpent",
         date: ~D[2026-05-23],
@@ -334,5 +355,10 @@ defmodule FrankFerreira.Projects do
     list()
     |> Enum.sort_by(& &1.date, {:desc, Date})
     |> Enum.take(limit)
+  end
+
+  @doc "The latest project, shown as what's currently shipping in Now / Status."
+  def shipping do
+    list() |> Enum.max_by(& &1.date, Date)
   end
 end
