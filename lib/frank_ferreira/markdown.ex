@@ -99,6 +99,24 @@ defmodule FrankFerreira.Markdown do
     {"img", attrs, nil, meta}
   end
 
+  # External links open in a new tab so the reader keeps this post open and comes
+  # back to it; internal links (starting with "/" or "#") navigate in the same tab.
+  # rel="noopener noreferrer" is a safety measure on the new-tab links.
+  def post_processor({"a", attrs, children, meta}) do
+    href =
+      case List.keyfind(attrs, "href", 0) do
+        {"href", value} -> value
+        _ -> ""
+      end
+
+    if String.starts_with?(href, "http://") or String.starts_with?(href, "https://") do
+      attrs = attrs ++ [{"target", "_blank"}, {"rel", "noopener noreferrer"}]
+      {"a", attrs, children, meta}
+    else
+      {"a", attrs, children, meta}
+    end
+  end
+
   def post_processor(node) do
     node
   end
