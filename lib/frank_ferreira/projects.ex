@@ -340,9 +340,8 @@ defmodule FrankFerreira.Projects do
         url: "https://sol.sbc.org.br/index.php/wcama/article/view/2941",
         github: "https://github.com/franknfjr/irrisusten",
         tech: [
-          %{name: "Arduino", logo: "arduino.cc"},
-          %{name: "Sensors", logo: "sensortechcanada.com"},
-          %{name: "Bluetooth", logo: "bluetooth.com"}
+          %{name: "Android", logo: "android.com"},
+          %{name: "Arduino", logo: "arduino.cc"}
         ]
       }
     ]

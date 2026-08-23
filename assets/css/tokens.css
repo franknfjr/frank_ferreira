@@ -75,6 +75,12 @@ html { scroll-behavior: smooth; }
   background: var(--paper-2); color: var(--ink-2);
   border: 1px solid var(--rule);
 }
+.ff-chip .ff-tag-logo {
+  width: 1.15em; height: 1.15em;
+  display: block; flex: none;
+  object-fit: contain;
+  opacity: .85;
+}
 .ff-chip.is-active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .ff-chip.accent { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
 .ff-tag { font-family: var(--mono); font-size: 11px; color: var(--accent); }

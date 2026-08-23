@@ -41,6 +41,57 @@ defmodule FrankFerreiraWeb.ProjectsLive do
     {:noreply, assign(socket, selected_project: nil)}
   end
 
+  # Tag => logo SVG. Tech tags reuse the Devicon set the blog uses for code-block
+  # language logos; "open source" gets the OSI keyhole. Tags with no icon
+  # (Bluetooth, Sensors, ...) simply render as text.
+  @tag_logos %{
+    "open source" => "/images/osi.svg",
+    "android" => "android",
+    "arduino" => "arduino",
+    "css" => "css3",
+    "elixir" => "elixir",
+    "erlang" => "erlang",
+    "expo" => "expo",
+    "html" => "html5",
+    "java" => "java",
+    "javascript" => "javascript",
+    "kotlin" => "kotlin",
+    "liveview" => "phoenix",
+    "phoenix" => "phoenix",
+    "postgresql" => "postgresql",
+    "python" => "python",
+    "react" => "react",
+    "react native" => "react",
+    "ruby" => "ruby",
+    "rust" => "rust",
+    "swift" => "swift",
+    "typescript" => "typescript",
+    "vite" => "vite"
+  }
+
+  attr :name, :string, required: true
+  attr :class, :string, default: "ff-chip"
+  attr :rest, :global
+
+  defp tech_tag(assigns) do
+    assigns = assign(assigns, :logo, tag_logo(assigns.name))
+
+    ~H"""
+    <span class={@class} {@rest}>
+      <img :if={@logo} class="ff-tag-logo" src={@logo} alt="" aria-hidden="true" />
+      <%= @name %>
+    </span>
+    """
+  end
+
+  defp tag_logo(name) do
+    case Map.get(@tag_logos, String.downcase(name)) do
+      "/" <> _ = path -> path
+      file when is_binary(file) -> "/images/devicon/#{file}.svg"
+      nil -> nil
+    end
+  end
+
   def render(assigns) do
     ~H"""
     <div class="ff-page">
@@ -85,10 +136,13 @@ defmodule FrankFerreiraWeb.ProjectsLive do
           <button
             phx-click="filter_tag"
             phx-value-tag={tag}
-            class={"ff-chip" <> if @selected_tag == tag, do: " is-active", else: ""}
-            style="border:0;cursor:pointer;"
+            class="ff-chip-btn"
+            style="border:0;cursor:pointer;padding:0;background:none;"
           >
-            <%= tag %>
+            <.tech_tag
+              name={tag}
+              class={"ff-chip" <> if @selected_tag == tag, do: " is-active", else: ""}
+            />
           </button>
         <% end %>
         <span style="flex:1"></span>
@@ -134,12 +188,10 @@ defmodule FrankFerreiraWeb.ProjectsLive do
                   <span class="ff-chip accent" style="font-size:10px;"><%= gettext("latest") %></span>
                 <% end %>
                 <%= if project.github do %>
-                  <span
-                    class="ff-chip"
+                  <.tech_tag
+                    name={gettext("open source")}
                     style="font-size:10px; color: var(--good); border-color: color-mix(in oklch, var(--good) 50%, transparent);"
-                  >
-                    <%= gettext("open source") %>
-                  </span>
+                  />
                 <% end %>
               </div>
               <div style="font-size: 14px; color: var(--ink-3); margin-top: 4px; max-width: 540px;">
@@ -147,7 +199,7 @@ defmodule FrankFerreiraWeb.ProjectsLive do
               </div>
               <div style="display:flex; flex-wrap: wrap; gap: 6px; margin-top: 10px;">
                 <%= for t <- project.tech do %>
-                  <span class="ff-chip" style="font-size:10px;"><%= t.name %></span>
+                  <.tech_tag name={t.name} style="font-size:10px;" />
                 <% end %>
               </div>
             </div>
@@ -220,10 +272,10 @@ defmodule FrankFerreiraWeb.ProjectsLive do
               </p>
               <div style="margin-top: 18px; display:flex; flex-wrap: wrap; gap: 8px;">
                 <%= if @selected_project.github do %>
-                  <span class="ff-chip accent"><%= gettext("open source") %></span>
+                  <.tech_tag name={gettext("open source")} class="ff-chip accent" />
                 <% end %>
                 <%= for t <- @selected_project.tech do %>
-                  <span class="ff-chip"><%= t.name %></span>
+                  <.tech_tag name={t.name} />
                 <% end %>
               </div>
               <div style="margin-top: 22px; display:flex; flex-wrap: wrap; gap: 10px;">
