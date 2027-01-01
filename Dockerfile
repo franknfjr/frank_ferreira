@@ -20,6 +20,10 @@ ARG RUNNER_IMAGE="debian:${DEBIAN_VERSION}"
 
 FROM ${BUILDER_IMAGE} as builder
 
+# Debian 11 (bullseye) is past end of life and its security packages now live
+# only on archive.debian.org. Drop this (here and below) when moving to Debian 12.
+RUN sed -i 's|deb.debian.org/debian-security|archive.debian.org/debian-security|' /etc/apt/sources.list
+
 # install build dependencies
 RUN apt-get update -y && apt-get install -y build-essential git npm \
     && apt-get clean && rm -f /var/lib/apt/lists/*_*
@@ -51,6 +55,13 @@ COPY lib lib
 
 COPY assets assets
 
+# OTP 25.2.3 rejects GitHub's current certificate chain, so `mix tailwind` can't
+# download its own binary. Fetch it here instead. Keep the version in sync with
+# config/config.exs; the checksum comes from the release's sha256sums.txt.
+ADD https://github.com/tailwindlabs/tailwindcss/releases/download/v3.3.2/tailwindcss-linux-x64 _build/tailwind-linux-x64
+RUN echo "5bd251041e090d38a0843af2db5ba46859b51f588aca0ec7546f512479889f64  _build/tailwind-linux-x64" | sha256sum -c - \
+    && chmod +x _build/tailwind-linux-x64
+
 # compile assets with esbuild and npm
 RUN cd assets \
     && npm install \
@@ -70,7 +81,8 @@ RUN mix release
 # the compiled release and other runtime necessities
 FROM ${RUNNER_IMAGE}
 
-RUN apt-get update -y && \
+RUN sed -i 's|deb.debian.org/debian-security|archive.debian.org/debian-security|' /etc/apt/sources.list && \
+    apt-get update -y && \
     apt-get install -y libstdc++6 openssl libncurses5 locales ca-certificates \
     && apt-get clean && rm -f /var/lib/apt/lists/*_*
 
