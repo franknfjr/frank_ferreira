@@ -8,9 +8,120 @@ defmodule FrankFerreira.Projects do
 
   import FrankFerreiraWeb.Gettext
 
+  # Pinned on the home page whatever its date: it leads the "Recently shipped"
+  # strip and is the project named in Now / Status.
+  @pinned_id "baenao"
+
   @doc "Every project, newest editorial order first."
   def list do
     [
+      %{
+        id: "baenao",
+        name: "Baenão",
+        date: ~D[2026-12-31],
+        image: "/images/baenao.jpg",
+        description:
+          gettext(
+            "3D browser game set in Clube do Remo's stadium. Walk around, kick a ball with other fans, and try to score."
+          ),
+        full_description:
+          gettext(
+            "Baenão is Clube do Remo's stadium in Belém, rebuilt in 3D to run right in the browser. You walk around, kick a ball with whoever is online, take on another fan in a penalty shootout, and climb the ranking. There is also Dia de Remo, which reenacts Remo 2x1 Athletico-PR with the crowd and the songs. The 3D is Three.js, and the server is Elixir with Phoenix Channels and SQLite, deployed on Fly.io. It is a fan project, free and unofficial."
+          ),
+        url: "https://baenao.frankferreira.com.br",
+        github: nil,
+        tech: [
+          %{name: "Elixir", logo: "elixir-lang.org"},
+          %{name: "Phoenix", logo: "phoenixframework.org"},
+          %{name: "Three.js", logo: "threejs.org"},
+          %{name: "JavaScript", logo: "javascript.dev.br"}
+        ]
+      },
+      %{
+        id: "re-pa-na-lambada",
+        name: "Re-Pa na Lambada",
+        date: ~D[2026-12-29],
+        image: "/images/repanalambada.png",
+        description:
+          gettext(
+            "Rhythm game where every card is a Remo x Paysandu match, to the beat of a lambada."
+          ),
+        full_description:
+          gettext(
+            "Re-Pa na Lambada is a rhythm game in the style of Guitar Hero, and each card is a Remo x Paysandu match. The card runs down the lane of whoever won (draws have their own lane) and you hit it on the beat. You can play all 824 matches or only the 445 official ones, on three difficulty levels. Or just watch it play itself. Built with Elixir, Phoenix, and LiveView, with match data from Enciclopédia do Leão."
+          ),
+        url: "https://lambada.frankferreira.com.br",
+        github: nil,
+        tech: [
+          %{name: "Elixir", logo: "elixir-lang.org"},
+          %{name: "Phoenix", logo: "phoenixframework.org"},
+          %{name: "LiveView", logo: "phoenixframework.org"},
+          %{name: "JavaScript", logo: "javascript.dev.br"}
+        ]
+      },
+      %{
+        id: "corneta-e-clarim",
+        name: "Corneta e Clarim",
+        date: ~D[2026-12-27],
+        image: "/images/corneta.png",
+        description:
+          gettext("A bugle to play in the browser with the keyboard, mouse, or touch."),
+        full_description:
+          gettext(
+            "Corneta e Clarim is a bugle you play in the browser. Each key from A to J is a note, and holding it down makes you blow harder. You pick between a bugle in B flat, one in G, and a clarion in E flat. Everything lives in a single HTML file, with no dependencies and no audio files: the sound is generated on the spot with the Web Audio API. Open-source."
+          ),
+        url: "https://corneta.frankferreira.com.br",
+        github: "https://github.com/franknfjr/corneta",
+        tech: [
+          %{name: "HTML", logo: "/images/html5-logo.svg"},
+          %{name: "CSS", logo: "/images/css3-logo.svg"},
+          %{name: "JavaScript", logo: "javascript.dev.br"}
+        ]
+      },
+      %{
+        id: "paciencia-aurora",
+        name: "Paciência Aurora",
+        date: ~D[2026-12-25],
+        image: "/images/pacienciaaurora.png",
+        description:
+          gettext(
+            "Klondike solitaire with big cards and no ads, on the web and on the Play Store."
+          ),
+        full_description:
+          gettext(
+            "Paciência Aurora is classic Klondike solitaire, with big cards and a clean table. You draw one card or three, undo up to 100 moves, and ask for a hint when you get stuck. Close it whenever you want, the game picks up where you left off. No account and no ads, and the Android app works offline. The game is HTML, CSS, and JavaScript, the same code on the web and inside the app."
+          ),
+        url: "https://paciencia.frankferreira.com.br",
+        github: nil,
+        tech: [
+          %{name: "Android", logo: "android.com"},
+          %{name: "HTML", logo: "/images/html5-logo.svg"},
+          %{name: "CSS", logo: "/images/css3-logo.svg"},
+          %{name: "JavaScript", logo: "javascript.dev.br"}
+        ]
+      },
+      %{
+        id: "unissono",
+        name: "Uníssono",
+        date: ~D[2026-12-25],
+        image: "/images/unissono.png",
+        description:
+          gettext(
+            "Tuner for guitar, bass, ukulele, violin, and cavaquinho, on the web and on the Play Store."
+          ),
+        full_description:
+          gettext(
+            "Uníssono is a tuner for string instruments: guitar, bass, ukulele, violin, and cavaquinho. You play one string at a time and follow the screen until it reaches the green range. It finds the string by itself, or you choose it by hand, and there are alternate tunings like Drop D and DADGAD. The microphone is only used to measure the pitch. The sound is analyzed on your own device, so nothing is recorded or sent anywhere."
+          ),
+        url: "https://unissono.frankferreira.com.br",
+        github: nil,
+        tech: [
+          %{name: "Android", logo: "android.com"},
+          %{name: "HTML", logo: "/images/html5-logo.svg"},
+          %{name: "CSS", logo: "/images/css3-logo.svg"},
+          %{name: "JavaScript", logo: "javascript.dev.br"}
+        ]
+      },
       %{
         id: "oculpado",
         name: "O Culpado",
@@ -39,11 +150,11 @@ defmodule FrankFerreira.Projects do
         image: "/images/serpent.svg",
         description:
           gettext(
-            "Retro 8-bit snake game for Android with skins, ranking, and chiptune soundtrack — currently in Play Store review."
+            "Retro 8-bit snake game for Android with skins, ranking, and chiptune soundtrack. Out now on the Play Store."
           ),
         full_description:
           gettext(
-            "Serpent revisits the classic Nokia snake with chiptune music synthesized in real time, unlockable skins, achievements, and a global ranking. Free, offline-first, no login. Built natively for Android and currently under Play Store review. This entry is the landing page for the game."
+            "Serpent revisits the classic Nokia snake with chiptune music synthesized in real time, unlockable skins, achievements, and a global ranking. Free, offline-first, no login. Built natively for Android and available on the Play Store. This entry is the landing page for the game."
           ),
         url: "https://serpent.frankferreira.com.br",
         github: nil,
@@ -60,11 +171,11 @@ defmodule FrankFerreira.Projects do
         image: "/images/parazaodamemoria.png",
         description:
           gettext(
-            "Pará-themed memory card game with sound, speech, and haptics. Built with Expo and React Native; an Android release is on the way."
+            "Pará-themed memory card game with sound, speech, and haptics. Built with Expo and React Native, and available on the Play Store."
           ),
         full_description:
           gettext(
-            "Parazão da Memória is a memory card game themed around Pará. It pairs cards with sound effects, spoken cues, and haptic feedback for a tactile feel, built with Expo and React Native (TypeScript). The Expo build is done and an Android release for the Play Store is on the way."
+            "Parazão da Memória is a memory card game themed around Pará. It pairs cards with sound effects, spoken cues, and haptic feedback for a tactile feel, built with Expo and React Native (TypeScript). It is available for Android on the Play Store."
           ),
         url: "https://parazaodamemoria.frankferreira.com.br",
         github: nil,
@@ -348,16 +459,17 @@ defmodule FrankFerreira.Projects do
   end
 
   @doc """
-  The most recently dated projects, for the home page "Recently shipped" strip.
+  Projects for the home page "Recently shipped" strip: the pinned one first,
+  then the most recently dated.
   """
   def recent(limit \\ 3) do
-    list()
-    |> Enum.sort_by(& &1.date, {:desc, Date})
-    |> Enum.take(limit)
+    {pinned, others} = Enum.split_with(list(), &(&1.id == @pinned_id))
+
+    Enum.take(pinned ++ Enum.sort_by(others, & &1.date, {:desc, Date}), limit)
   end
 
-  @doc "The latest project, shown as what's currently shipping in Now / Status."
+  @doc "The pinned project, shown as what's currently shipping in Now / Status."
   def shipping do
-    list() |> Enum.max_by(& &1.date, Date)
+    hd(recent(1))
   end
 end

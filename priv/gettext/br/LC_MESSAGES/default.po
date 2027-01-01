@@ -21,7 +21,7 @@ msgstr "Sobre"
 msgid "Actions"
 msgstr "Ações"
 
-#: lib/frank_ferreira_web/live/projects.ex:51
+#: lib/frank_ferreira_web/live/projects.ex:102
 #, elixir-autogen, elixir-format
 msgid "Projects"
 msgstr "Projetos"
@@ -92,42 +92,42 @@ msgstr "Não conseguimos encontrar a internet"
 msgid "May"
 msgstr "Mai"
 
-#: lib/frank_ferreira/projects.ex:276
+#: lib/frank_ferreira/projects.ex:387
 #, elixir-autogen, elixir-format
 msgid "Healthcare"
 msgstr "Cuidados de saúde"
 
-#: lib/frank_ferreira/projects.ex:311
+#: lib/frank_ferreira/projects.ex:422
 #, elixir-autogen, elixir-format
 msgid "Introduction to Elixir and Phoenix"
 msgstr "Introdução ao Elixir e Phoenix"
 
-#: lib/frank_ferreira/projects.ex:329
+#: lib/frank_ferreira/projects.ex:440
 #, elixir-autogen, elixir-format
 msgid "IrriSusten"
 msgstr ""
 
-#: lib/frank_ferreira/projects.ex:317
+#: lib/frank_ferreira/projects.ex:428
 #, elixir-autogen, elixir-format
 msgid "Repository for the Elixir and Phoenix mini-course, provided by the Applied Computing Laboratory at UFRA, functioning as a central repository for educational materials tailored to students and tech enthusiasts keen on exploring the dynamic realms of Elixir and Phoenix development."
 msgstr "Repositório para o mini-curso de Elixir e Phoenix, fornecido pelo Laboratório de Computação Aplicada da UFRA, funcionando como um repositório central para materiais educativos voltados para estudantes e entusiastas de tecnologia interessados em explorar os dinâmicos campos de desenvolvimento de Elixir e Phoenix."
 
-#: lib/frank_ferreira/projects.ex:248
+#: lib/frank_ferreira/projects.ex:359
 #, elixir-autogen, elixir-format
 msgid "The Voter Intentions System is a digital platform designed to facilitate the collection and analysis of data related to voters' preferences in a specific political context."
 msgstr "O Sistema de Intenções de Voto é uma plataforma digital projetada para facilitar a coleta e análise de dados relacionados às preferências dos eleitores em um contexto político específico."
 
-#: lib/frank_ferreira/projects.ex:337
+#: lib/frank_ferreira/projects.ex:448
 #, elixir-autogen, elixir-format
 msgid "The study introduces Irrisusten, an information system to manage plantation irrigation. It automates agricultural production control and reduces water wastage. It features web and mobile interfaces, utilizing physical components like Arduino Uno, sensors, relays, and Bluetooth modules."
 msgstr "O estudo apresenta o Irrisusten, um sistema de informações para gerenciar a irrigação de plantações. Ele automatiza o controle da produção agrícola e reduz o desperdício de água. Possui interfaces web e mobile, utilizando componentes físicos como Arduino Uno, sensores, relés e módulos Bluetooth."
 
-#: lib/frank_ferreira/projects.ex:243
+#: lib/frank_ferreira/projects.ex:354
 #, elixir-autogen, elixir-format
 msgid "Voter Intentions System"
 msgstr "Sistema de Intenções de Voto"
 
-#: lib/frank_ferreira/projects.ex:265
+#: lib/frank_ferreira/projects.ex:376
 #, elixir-autogen, elixir-format
 msgid "The Markdown in Elixir project converts Markdown files to HTML and Livebook using the Elixir language, leveraging its efficiency and scalability. It provides a flexible solution for developers to format text quickly and effectively in various online and data development contexts."
 msgstr "O projeto Markdown em Elixir converte arquivos Markdown para HTML e Livebook usando a linguagem Elixir, aproveitando sua eficiência e escalabilidade. Ele oferece uma solução flexível para desenvolvedores formatarem texto de forma rápida e eficaz em diversos contextos de desenvolvimento online e de dados."
@@ -493,17 +493,17 @@ msgstr "Quarta"
 msgid "Building software in Brazil. Passionate about creating tools that make life easier."
 msgstr "Construindo software no Brasil. Apaixonado por criar ferramentas que facilitam a vida."
 
-#: lib/frank_ferreira/projects.ex:263
+#: lib/frank_ferreira/projects.ex:374
 #, elixir-autogen, elixir-format
 msgid "Converts Markdown files to HTML and Livebook using Elixir."
 msgstr "Converte arquivos Markdown para HTML e Livebook usando Elixir."
 
-#: lib/frank_ferreira/projects.ex:280
+#: lib/frank_ferreira/projects.ex:391
 #, elixir-autogen, elixir-format
 msgid "Dashboard for patient appointments, medications, and hospital indicators."
 msgstr "Dashboard para consultas de pacientes, medicamentos e indicadores hospitalares."
 
-#: lib/frank_ferreira/projects.ex:315
+#: lib/frank_ferreira/projects.ex:426
 #, elixir-autogen, elixir-format
 msgid "Educational repository for Elixir and Phoenix mini-course at UFRA."
 msgstr "Repositório educacional para o mini-curso de Elixir e Phoenix na UFRA."
@@ -513,117 +513,117 @@ msgstr "Repositório educacional para o mini-curso de Elixir e Phoenix na UFRA."
 msgid "Hey, I'm Frank"
 msgstr "Ei, sou o Frank"
 
-#: lib/frank_ferreira/projects.ex:333
+#: lib/frank_ferreira/projects.ex:444
 #, elixir-autogen, elixir-format
 msgid "Information system to manage plantation irrigation with web and mobile interfaces."
 msgstr "Sistema de informação para gerenciar irrigação de plantações com interfaces web e mobile."
 
-#: lib/frank_ferreira/projects.ex:298
+#: lib/frank_ferreira/projects.ex:409
 #, elixir-autogen, elixir-format
 msgid "Internal content delivery network for file management."
 msgstr "Rede de distribuição de conteúdo interna para gerenciamento de arquivos."
 
-#: lib/frank_ferreira/projects.ex:246
+#: lib/frank_ferreira/projects.ex:357
 #, elixir-autogen, elixir-format
 msgid "Platform for collecting and analyzing voter preference data."
 msgstr "Plataforma para coleta e análise de dados de preferência dos eleitores."
 
-#: lib/frank_ferreira_web/live/projects.ex:250
+#: lib/frank_ferreira_web/live/projects.ex:302
 #, elixir-autogen, elixir-format
 msgid "Private project - no public links available"
 msgstr "Projeto privado - sem links públicos disponíveis"
 
-#: lib/frank_ferreira/projects.ex:282
+#: lib/frank_ferreira/projects.ex:393
 #, elixir-autogen, elixir-format
 msgid "The 'Healthcare' app provides a comprehensive overview of patient appointments, medications, phone calls, surgeries, financial transactions, and other relevant data, offering healthcare professionals a detailed insight into daily hospital indicators for better management and decision-making."
 msgstr "\n            O aplicativo 'Healthcare' fornece uma visão abrangente das consultas dos pacientes, medicamentos, telefonemas, cirurgias, transações financeiras e outros dados relevantes, oferecendo aos profissionais de saúde uma visão detalhada dos indicadores diários do hospital para melhor gestão e tomada de decisões."
 
-#: lib/frank_ferreira/projects.ex:300
+#: lib/frank_ferreira/projects.ex:411
 #, elixir-autogen, elixir-format
 msgid "The CDN (Content Delivery Network) system developed in Elixir was initially designed for internal file management. Using the Elixir language, the system offered an efficient and scalable solution to manage content distribution, optimizing access and file delivery across a network."
 msgstr "O sistema CDN (Content Delivery Network) desenvolvido em Elixir foi inicialmente projetado para gerenciamento interno de arquivos. Usando a linguagem Elixir, o sistema ofereceu uma solução eficiente e escalável para gerenciar a distribuição de conteúdo, otimizando o acesso e a entrega de arquivos através de uma rede. Esta plataforma permitiu o armazenamento, recuperação e atualização de arquivos de forma rápida e confiável, atendendo às necessidades de controle interno de uma organização."
 
-#: lib/frank_ferreira_web/live/projects.ex:242
+#: lib/frank_ferreira_web/live/projects.ex:294
 #, elixir-autogen, elixir-format
 msgid "View Project"
 msgstr "Ver Projeto"
 
-#: lib/frank_ferreira/projects.ex:169
+#: lib/frank_ferreira/projects.ex:280
 #, elixir-autogen, elixir-format
 msgid "Landing page developed for football player Mario Artur (Lateral / Meio Campista). A modern, responsive single-page application built with React and Vite, featuring the player's profile, career highlights, and contact information."
 msgstr "Landing page desenvolvida para o jogador de futebol Mario Artur (Lateral / Meio Campista). Uma aplicação single-page moderna e responsiva construída com React e Vite, apresentando o perfil do jogador, destaques da carreira e informações de contato."
 
-#: lib/frank_ferreira/projects.ex:165
+#: lib/frank_ferreira/projects.ex:276
 #, elixir-autogen, elixir-format
 msgid "Landing page for football player Mario Artur with player profile and career info."
 msgstr "Landing page para o jogador de futebol Mario Artur com perfil e informações da carreira."
 
-#: lib/frank_ferreira/projects.ex:148
+#: lib/frank_ferreira/projects.ex:259
 #, elixir-autogen, elixir-format
 msgid "Professional website developed for psychologist Bruna Caroline, offering online and in-person psychotherapy services. A modern, responsive single-page application built with React and Vite, deployed on Vercel."
 msgstr "Site profissional desenvolvido para a psicóloga Bruna Caroline, oferecendo serviços de psicoterapia online e presencial. Uma aplicação single-page moderna e responsiva construída com React e Vite, implantada na Vercel."
 
-#: lib/frank_ferreira/projects.ex:144
+#: lib/frank_ferreira/projects.ex:255
 #, elixir-autogen, elixir-format
 msgid "Professional website for psychologist Bruna Caroline with online and in-person psychotherapy services."
 msgstr "Site profissional para a psicóloga Bruna Caroline com serviços de psicoterapia online e presencial."
 
-#: lib/frank_ferreira/projects.ex:127
+#: lib/frank_ferreira/projects.ex:238
 #, elixir-autogen, elixir-format
 msgid "Product catalog and showcase developed for Circuito das Plantas, a plant shop offering a wide variety of plants, seedlings, and gardening products. A modern, responsive application built with React and Vite, featuring a product catalog and showcase for requesting products."
 msgstr "Catálogo de produtos e vitrine desenvolvido para o Circuito das Plantas, uma loja de plantas que oferece uma grande variedade de plantas, mudas e produtos de jardinagem. Uma aplicação moderna e responsiva construída com React e Vite, com catálogo de produtos e vitrine para solicitação de produtos."
 
-#: lib/frank_ferreira/projects.ex:123
+#: lib/frank_ferreira/projects.ex:234
 #, elixir-autogen, elixir-format
 msgid "Product catalog and showcase for requesting plants, seedlings, and gardening products."
 msgstr "Catálogo de produtos e vitrine para solicitação de plantas, mudas e produtos de jardinagem."
 
-#: lib/frank_ferreira/projects.ex:211
+#: lib/frank_ferreira/projects.ex:322
 #, elixir-autogen, elixir-format
 msgid "School management platform developed for Agenda Letiva, providing tools for managing student assessments, grades, and academic scheduling. Built with Elixir, Phoenix, and LiveView, offering a real-time, responsive interface for educators and administrators."
 msgstr "Plataforma de gestão escolar desenvolvida para a Agenda Letiva, oferecendo ferramentas para gerenciar avaliações de alunos, notas e calendário acadêmico. Construída com Elixir, Phoenix e LiveView, proporcionando uma interface responsiva e em tempo real para educadores e administradores."
 
-#: lib/frank_ferreira/projects.ex:207
+#: lib/frank_ferreira/projects.ex:318
 #, elixir-autogen, elixir-format
 msgid "School management platform for student assessments, grades, and academic scheduling."
 msgstr "Plataforma de gestão escolar para avaliações de alunos, notas e calendário acadêmico."
 
-#: lib/frank_ferreira/projects.ex:186
+#: lib/frank_ferreira/projects.ex:297
 #, elixir-autogen, elixir-format
 msgid "Mobile task management app with custom categories, filters, and confetti celebrations."
 msgstr "App mobile de gerenciamento de tarefas com categorias personalizadas, filtros e confetes de celebração."
 
-#: lib/frank_ferreira/projects.ex:190
+#: lib/frank_ferreira/projects.ex:301
 #, elixir-autogen, elixir-format
 msgid "Tarefinhas is a mobile task management app for Android, designed to organize tasks in a simple and fun way. Built with React Native and Expo, it features custom categories, task filtering, and confetti celebrations for completed tasks."
 msgstr "Tarefinhas é um app mobile de gerenciamento de tarefas para Android, projetado para organizar tarefas de forma simples e divertida. Construído com React Native e Expo, possui categorias personalizadas, filtro de tarefas e confetes de celebração para tarefas concluídas."
 
-#: lib/frank_ferreira/projects.ex:102
+#: lib/frank_ferreira/projects.ex:213
 #, elixir-autogen, elixir-format
 msgid "Educational space delivery game built as a fun challenge for kids with trending themes in Brazil."
 msgstr "Jogo educativo de entregas espaciais criado como desafio divertido para crianças com temas em alta no Brasil."
 
-#: lib/frank_ferreira/projects.ex:106
+#: lib/frank_ferreira/projects.ex:217
 #, elixir-autogen, elixir-format
 msgid "Entregador das Galaxias is an educational browser game created as a challenge for my niece Sofia, combining trending themes in Brazil 2026 in a playful and non-violent format. Built with pure HTML, CSS, and JavaScript, it features a space delivery adventure designed to be fun and relevant for kids."
 msgstr "Entregador das Galáxias é um jogo educativo no navegador criado como desafio para minha sobrinha Sofia, combinando temas em alta no Brasil 2026 em um formato lúdico e não violento. Construído com HTML, CSS e JavaScript puros, apresenta uma aventura de entregas espaciais projetada para ser divertida e relevante para crianças."
 
-#: lib/frank_ferreira/projects.ex:228
+#: lib/frank_ferreira/projects.ex:339
 #, elixir-autogen, elixir-format
 msgid "Real-time interactive voting app for live presentations and talks."
 msgstr "App de votação interativa em tempo real para apresentações e palestras."
 
-#: lib/frank_ferreira/projects.ex:230
+#: lib/frank_ferreira/projects.ex:341
 #, elixir-autogen, elixir-format
 msgid "VoceDecide is a real-time interactive voting application designed for live presentations and talks. Built with Elixir, Phoenix, and LiveView, it allows the audience to vote and decide what happens next during a presentation."
 msgstr "VoceDecide é uma aplicação de votação interativa em tempo real para apresentações e palestras. Construída com Elixir, Phoenix e LiveView, permite que o público vote e decida o que acontece a seguir durante uma apresentação."
 
-#: lib/frank_ferreira/projects.ex:83
+#: lib/frank_ferreira/projects.ex:194
 #, elixir-autogen, elixir-format
 msgid "Personal trainer website for body transformation programs for women 40+."
 msgstr "Site de personal trainer com programas de transformação corporal para mulheres 40+."
 
-#: lib/frank_ferreira/projects.ex:85
+#: lib/frank_ferreira/projects.ex:196
 #, elixir-autogen, elixir-format
 msgid "Professional website developed for Hugo André Personal, a personal trainer with 15+ years of experience specializing in body transformation for women 40+. Features training programs, workout details, and WhatsApp integration for client contact. Built with React and Vite, deployed on Vercel."
 msgstr "Site profissional desenvolvido para Hugo André Personal, personal trainer com mais de 15 anos de experiência especializado em transformação corporal para mulheres 40+. Inclui programas de treino, detalhes dos exercícios e integração com WhatsApp para contato com clientes. Construído com React e Vite, hospedado na Vercel."
@@ -723,7 +723,7 @@ msgstr "Gosto de resolver problemas complexos e criar soluções eficientes. Est
 msgid "I'm"
 msgstr "Sou o"
 
-#: lib/frank_ferreira_web/live/projects.ex:48
+#: lib/frank_ferreira_web/live/projects.ex:99
 #, elixir-autogen, elixir-format
 msgid "Index of works"
 msgstr "Índice de trabalhos"
@@ -803,7 +803,7 @@ msgstr "A bancada"
 msgid "The hardware and software I reach for every day — for writing Elixir, shipping Phoenix apps, and the occasional weekend game project."
 msgstr "O hardware e software que uso todo dia — para escrever Elixir, lançar apps Phoenix e o eventual projeto de jogo de fim de semana."
 
-#: lib/frank_ferreira_web/live/projects.ex:67
+#: lib/frank_ferreira_web/live/projects.ex:118
 #, elixir-autogen, elixir-format
 msgid "Things I've built and contributed to — client work, weekend experiments, and the occasional gift for my niece."
 msgstr "Coisas que construí e contribuí — trabalho para clientes, experimentos de fim de semana e um presente ocasional para minha sobrinha."
@@ -878,7 +878,7 @@ msgstr "destaque · mais lido"
 msgid "filed under"
 msgstr "arquivado em"
 
-#: lib/frank_ferreira_web/live/projects.ex:75
+#: lib/frank_ferreira_web/live/projects.ex:126
 #, elixir-autogen, elixir-format
 msgid "filter"
 msgstr "filtro"
@@ -914,9 +914,9 @@ msgstr "mais recentes"
 msgid "nothing else here yet."
 msgstr "nada mais por aqui ainda."
 
-#: lib/frank_ferreira_web/live/projects.ex:58
-#: lib/frank_ferreira_web/live/projects.ex:141
-#: lib/frank_ferreira_web/live/projects.ex:223
+#: lib/frank_ferreira_web/live/projects.ex:109
+#: lib/frank_ferreira_web/live/projects.ex:192
+#: lib/frank_ferreira_web/live/projects.ex:275
 #, elixir-autogen, elixir-format
 msgid "open source"
 msgstr "open source"
@@ -941,7 +941,7 @@ msgstr "relendo"
 msgid "role"
 msgstr "função"
 
-#: lib/frank_ferreira_web/live/projects.ex:58
+#: lib/frank_ferreira_web/live/projects.ex:109
 #, elixir-autogen, elixir-format
 msgid "shipped"
 msgstr "enviados"
@@ -951,7 +951,7 @@ msgstr "enviados"
 msgid "shipping"
 msgstr "lançando"
 
-#: lib/frank_ferreira_web/live/projects.ex:58
+#: lib/frank_ferreira_web/live/projects.ex:109
 #, elixir-autogen, elixir-format
 msgid "since"
 msgstr "desde"
@@ -1017,7 +1017,7 @@ msgid "Share"
 msgstr "Compartilhar"
 
 #: lib/frank_ferreira_web/live/blog_live.ex:61
-#: lib/frank_ferreira_web/live/projects.ex:82
+#: lib/frank_ferreira_web/live/projects.ex:133
 #, elixir-autogen, elixir-format
 msgid "all"
 msgstr "tudo"
@@ -1032,12 +1032,12 @@ msgstr "feito com phoenix + liveview"
 msgid "copy link"
 msgstr "copiar link"
 
-#: lib/frank_ferreira_web/live/projects.ex:96
+#: lib/frank_ferreira_web/live/projects.ex:150
 #, elixir-autogen, elixir-format
 msgid "index"
 msgstr "índice"
 
-#: lib/frank_ferreira_web/live/projects.ex:134
+#: lib/frank_ferreira_web/live/projects.ex:188
 #, elixir-autogen, elixir-format
 msgid "latest"
 msgstr "novo"
@@ -1077,12 +1077,12 @@ msgid "nav.writing"
 msgstr "artigos"
 
 #: lib/frank_ferreira_web/live/home_live.ex:210
-#: lib/frank_ferreira_web/live/projects.ex:156
+#: lib/frank_ferreira_web/live/projects.ex:208
 #, elixir-autogen, elixir-format
 msgid "open"
 msgstr "abrir"
 
-#: lib/frank_ferreira_web/live/projects.ex:96
+#: lib/frank_ferreira_web/live/projects.ex:150
 #, elixir-autogen, elixir-format
 msgid "view"
 msgstr "modo"
@@ -1113,16 +1113,6 @@ msgstr "este é o primeiro"
 #, elixir-autogen, elixir-format
 msgid "you're caught up"
 msgstr "você está em dia"
-
-#: lib/frank_ferreira/projects.ex:41
-#, elixir-autogen, elixir-format
-msgid "Retro 8-bit snake game for Android with skins, ranking, and chiptune soundtrack — currently in Play Store review."
-msgstr ""
-
-#: lib/frank_ferreira/projects.ex:45
-#, elixir-autogen, elixir-format
-msgid "Serpent revisits the classic Nokia snake with chiptune music synthesized in real time, unlockable skins, achievements, and a global ranking. Free, offline-first, no login. Built natively for Android and currently under Play Store review. This entry is the landing page for the game."
-msgstr ""
 
 #: lib/frank_ferreira_web/live/home_live.ex:45
 #, elixir-autogen, elixir-format
@@ -1164,27 +1154,87 @@ msgstr "Comunidade."
 msgid "Joined the organizing teams of three dev communities: DevsNorte, AWS User Group, and ELUG PA."
 msgstr "Entrei para a organização de três comunidades dev: DevsNorte, AWS User Group e Elug PA."
 
-#: lib/frank_ferreira/projects.ex:66
-#, elixir-autogen, elixir-format
-msgid "Parazão da Memória is a memory card game themed around Pará. It pairs cards with sound effects, spoken cues, and haptic feedback for a tactile feel, built with Expo and React Native (TypeScript). The Expo build is done and an Android release for the Play Store is on the way."
-msgstr "Parazão da Memória é um jogo da memória com tema paraense. Combina as cartas com efeitos sonoros, narração por voz e feedback tátil (vibração), feito com Expo e React Native (TypeScript). O build no Expo está pronto e uma versão Android para a Play Store está a caminho."
-
-#: lib/frank_ferreira/projects.ex:62
-#, elixir-autogen, elixir-format
-msgid "Pará-themed memory card game with sound, speech, and haptics. Built with Expo and React Native; an Android release is on the way."
-msgstr "Jogo da memória com tema paraense, com som, fala e vibração. Feito com Expo e React Native; uma versão Android está a caminho."
-
 #: lib/frank_ferreira_web/live/home_live.ex:50
 #, elixir-autogen, elixir-format
 msgid "Read articles"
 msgstr "Ler artigos"
 
-#: lib/frank_ferreira/projects.ex:24
+#: lib/frank_ferreira/projects.ex:135
 #, elixir-autogen, elixir-format
 msgid "O Culpado takes matches where a team was knocked out or lost and shows only the players who actually took the field for the losing side. You point at as many as you want as the ones to blame, and the vote updates in real time for everyone watching. Fan opinion turned into a live ranking, built with Elixir, Phoenix, and LiveView with PubSub, SQLite for persistence, and deployed on Fly.io. Open-source."
 msgstr "O Culpado pega os jogos em que uma seleção foi eliminada ou perdeu e mostra só quem entrou em campo pelo time que perdeu. Você aponta quantos quiser como culpados e a votação atualiza em tempo real pra todo mundo que está na página. É opinião de torcedor virando ranking ao vivo, feito com Elixir, Phoenix e LiveView com PubSub, SQLite pra guardar os votos e deploy na Fly.io. Open-source."
 
-#: lib/frank_ferreira/projects.ex:20
+#: lib/frank_ferreira/projects.ex:131
 #, elixir-autogen, elixir-format
 msgid "Real-time app where fans vote on who to blame for a team's elimination, updating live for everyone on the page."
 msgstr "App em tempo real onde torcedores votam em quem é o culpado pela eliminação de um time, atualizando ao vivo pra todo mundo na página."
+
+#: lib/frank_ferreira/projects.ex:24
+#, elixir-autogen, elixir-format
+msgid "3D browser game set in Clube do Remo's stadium. Walk around, kick a ball with other fans, and try to score."
+msgstr "Jogo 3D no navegador que se passa no estádio do Clube do Remo. Ande por lá, bata bola com outros torcedores e tente fazer gol."
+
+#: lib/frank_ferreira/projects.ex:68
+#, elixir-autogen, elixir-format
+msgid "A bugle to play in the browser with the keyboard, mouse, or touch."
+msgstr "Uma corneta pra tocar no navegador, pelo teclado, mouse ou toque."
+
+#: lib/frank_ferreira/projects.ex:28
+#, elixir-autogen, elixir-format
+msgid "Baenão is Clube do Remo's stadium in Belém, rebuilt in 3D to run right in the browser. You walk around, kick a ball with whoever is online, take on another fan in a penalty shootout, and climb the ranking. There is also Dia de Remo, which reenacts Remo 2x1 Athletico-PR with the crowd and the songs. The 3D is Three.js, and the server is Elixir with Phoenix Channels and SQLite, deployed on Fly.io. It is a fan project, free and unofficial."
+msgstr "Baenão é o estádio do Clube do Remo, em Belém, refeito em 3D pra rodar direto no navegador. Você anda por lá, bate bola com quem estiver online, disputa pênaltis com outro torcedor e sobe no ranking. Tem também o Dia de Remo, que encena o Remo 2x1 Athletico-PR com a torcida e as músicas. O 3D é Three.js, e o servidor é Elixir com Phoenix Channels e SQLite, no ar pela Fly.io. É projeto de torcedor, grátis e não oficial."
+
+#: lib/frank_ferreira/projects.ex:70
+#, elixir-autogen, elixir-format
+msgid "Corneta e Clarim is a bugle you play in the browser. Each key from A to J is a note, and holding it down makes you blow harder. You pick between a bugle in B flat, one in G, and a clarion in E flat. Everything lives in a single HTML file, with no dependencies and no audio files: the sound is generated on the spot with the Web Audio API. Open-source."
+msgstr "Corneta e Clarim é uma corneta pra tocar no navegador. Cada tecla de A a J é uma nota, e segurar aumenta a força do sopro. Você escolhe entre corneta em Si bemol, corneta em Sol e clarim em Mi bemol. Fica tudo em um único arquivo HTML, sem dependências nem arquivos de áudio: o som é gerado na hora com a Web Audio API. Open-source."
+
+#: lib/frank_ferreira/projects.ex:87
+#, elixir-autogen, elixir-format
+msgid "Klondike solitaire with big cards and no ads, on the web and on the Play Store."
+msgstr "Paciência Klondike com cartas grandes e sem anúncios, na web e na Play Store."
+
+#: lib/frank_ferreira/projects.ex:91
+#, elixir-autogen, elixir-format
+msgid "Paciência Aurora is classic Klondike solitaire, with big cards and a clean table. You draw one card or three, undo up to 100 moves, and ask for a hint when you get stuck. Close it whenever you want, the game picks up where you left off. No account and no ads, and the Android app works offline. The game is HTML, CSS, and JavaScript, the same code on the web and inside the app."
+msgstr "Paciência Aurora é a paciência Klondike clássica, com cartas grandes e uma mesa limpa. Você vira uma carta ou três, desfaz até 100 jogadas e pede uma dica quando trava. Pode fechar quando quiser, a partida continua de onde parou. Sem conta e sem anúncios, e o app Android funciona sem internet. O jogo é HTML, CSS e JavaScript, o mesmo código na web e dentro do app."
+
+#: lib/frank_ferreira/projects.ex:50
+#, elixir-autogen, elixir-format
+msgid "Re-Pa na Lambada is a rhythm game in the style of Guitar Hero, and each card is a Remo x Paysandu match. The card runs down the lane of whoever won (draws have their own lane) and you hit it on the beat. You can play all 824 matches or only the 445 official ones, on three difficulty levels. Or just watch it play itself. Built with Elixir, Phoenix, and LiveView, with match data from Enciclopédia do Leão."
+msgstr "Re-Pa na Lambada é um jogo de ritmo no estilo Guitar Hero, e cada card é um Remo x Paysandu. O card corre na pista de quem venceu (empate tem pista própria) e você bate no ritmo da música. Dá pra jogar todos os 824 jogos ou só os 445 oficiais, em três níveis. Ou só assistir, que ele toca sozinho. Feito com Elixir, Phoenix e LiveView, com os dados dos jogos da Enciclopédia do Leão."
+
+#: lib/frank_ferreira/projects.ex:46
+#, elixir-autogen, elixir-format
+msgid "Rhythm game where every card is a Remo x Paysandu match, to the beat of a lambada."
+msgstr "Jogo de ritmo em que cada card é um Remo x Paysandu, na batida de uma lambada."
+
+#: lib/frank_ferreira/projects.ex:109
+#, elixir-autogen, elixir-format
+msgid "Tuner for guitar, bass, ukulele, violin, and cavaquinho, on the web and on the Play Store."
+msgstr "Afinador para violão, guitarra, baixo, ukulele, violino e cavaquinho, na web e na Play Store."
+
+#: lib/frank_ferreira/projects.ex:113
+#, elixir-autogen, elixir-format
+msgid "Uníssono is a tuner for string instruments: guitar, bass, ukulele, violin, and cavaquinho. You play one string at a time and follow the screen until it reaches the green range. It finds the string by itself, or you choose it by hand, and there are alternate tunings like Drop D and DADGAD. The microphone is only used to measure the pitch. The sound is analyzed on your own device, so nothing is recorded or sent anywhere."
+msgstr "Uníssono é um afinador para instrumentos de corda: violão, guitarra, baixo, ukulele, violino e cavaquinho. Você toca uma corda por vez e segue a tela até chegar na faixa verde. Ele acha a corda sozinho, ou você escolhe na mão, e tem afinações alternativas como Drop D e DADGAD. O microfone só serve pra medir a frequência da corda. O som é analisado no próprio aparelho, nada é gravado nem enviado."
+
+#: lib/frank_ferreira/projects.ex:177
+#, elixir-autogen, elixir-format
+msgid "Parazão da Memória is a memory card game themed around Pará. It pairs cards with sound effects, spoken cues, and haptic feedback for a tactile feel, built with Expo and React Native (TypeScript). It is available for Android on the Play Store."
+msgstr "Parazão da Memória é um jogo da memória com tema paraense. Combina as cartas com efeitos sonoros, narração por voz e feedback tátil (vibração), feito com Expo e React Native (TypeScript). Está disponível para Android na Play Store."
+
+#: lib/frank_ferreira/projects.ex:173
+#, elixir-autogen, elixir-format
+msgid "Pará-themed memory card game with sound, speech, and haptics. Built with Expo and React Native, and available on the Play Store."
+msgstr "Jogo da memória com tema paraense, com som, fala e vibração. Feito com Expo e React Native, e disponível na Play Store."
+
+#: lib/frank_ferreira/projects.ex:152
+#, elixir-autogen, elixir-format
+msgid "Retro 8-bit snake game for Android with skins, ranking, and chiptune soundtrack. Out now on the Play Store."
+msgstr "Jogo da cobrinha retrô em 8 bits para Android, com skins, ranking e trilha chiptune. Já está na Play Store."
+
+#: lib/frank_ferreira/projects.ex:156
+#, elixir-autogen, elixir-format
+msgid "Serpent revisits the classic Nokia snake with chiptune music synthesized in real time, unlockable skins, achievements, and a global ranking. Free, offline-first, no login. Built natively for Android and available on the Play Store. This entry is the landing page for the game."
+msgstr "Serpent revisita o clássico jogo da cobrinha da Nokia, com música chiptune gerada em tempo real, skins desbloqueáveis, conquistas e ranking global. É grátis, funciona offline e não pede login. Feito nativo para Android e disponível na Play Store. O link leva para a página de apresentação do jogo."
